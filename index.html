@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pollería El Sabor</title>
+
+    <style>
+
+        /* RESET */
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        /* BODY */
+        body{
+            font-family:Arial, sans-serif;
+            background-color:#fff8f0;
+            color:#333;
+        }
+
+        /* HEADER */
+        header{
+            background-color:#d62828;
+            color:white;
+            text-align:center;
+            padding:30px 20px;
+        }
+
+        header h1{
+            font-size:42px;
+            margin-bottom:10px;
+        }
+
+        header p{
+            font-size:18px;
+        }
+
+        /* NAVBAR */
+        nav{
+            background-color:#f77f00;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+            font-size:18px;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:yellow;
+        }
+
+        /* BANNER */
+        .banner{
+            background-image:url('https://img.magnific.com/vector-gratis/banner-chicken-farm-personaje-dibujos-animados-pollo-blanco_1308-90659.jpg?semt=ais_hybrid&w=740&q=80');
+
+            background-size:cover;
+            background-position:center;
+
+            height:350px;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .banner h2{
+            background-color:rgba(0,0,0,0.6);
+            color:white;
+
+            padding:20px 30px;
+            border-radius:10px;
+
+            font-size:32px;
+            text-align:center;
+        }
+
+        /* SECCIONES */
+        section{
+            padding:50px 20px;
+        }
+
+        section h2{
+            text-align:center;
+            margin-bottom:40px;
+            color:#d62828;
+            font-size:35px;
+        }
+
+        /* CONTENEDOR */
+        .contenedor{
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            flex-wrap:wrap;
+        }
+
+        /* TARJETAS */
+        .card{
+            background-color:white;
+            width:320px;
+
+            border-radius:15px;
+            overflow:hidden;
+
+            box-shadow:0px 4px 15px rgba(0,0,0,0.2);
+
+            transition:transform 0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card img{
+            width:100%;
+            height:220px;
+            object-fit:cover;
+        }
+
+        .card h3{
+            margin:15px;
+            color:#d62828;
+            font-size:24px;
+        }
+
+        .card p{
+            margin:0 15px 15px;
+            line-height:1.5;
+        }
+
+        .card span{
+            display:block;
+            margin:15px;
+
+            color:#f77f00;
+            font-size:24px;
+            font-weight:bold;
+        }
+
+        /* BOTON DELIVERY */
+        .btn{
+            display:block;
+
+            width:85%;
+
+            margin:20px auto;
+
+            background-color:#25D366;
+            color:white;
+
+            text-align:center;
+            text-decoration:none;
+
+            padding:12px;
+
+            border-radius:10px;
+
+            font-weight:bold;
+
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background-color:#1da851;
+            transform:scale(1.03);
+        }
+
+        /* FOOTER */
+        footer{
+            background-color:#222;
+            color:white;
+
+            text-align:center;
+
+            padding:25px;
+
+            margin-top:30px;
+        }
+
+        footer p{
+            margin:8px 0;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width:768px){
+
+            .banner h2{
+                font-size:24px;
+                margin:0 15px;
+            }
+
+            nav a{
+                display:block;
+                margin:10px 0;
+            }
+
+            .card{
+                width:90%;
+            }
+
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🍗 Pollería Polla Con Sabor</h1>
+        <p>El mejor pollo a la brasa de San Juan de Lurigancho</p>
+    </header>
+    <nav>
+        <a href="#menu">Menú</a>
+        <a href="#promociones">Promociones</a>
+        <a href="#bebidas">Bebidas</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+    <section class="banner">
+        <h2>¡Disfruta nuestro delicioso pollo con papas fritas!</h2>
+    </section>
+    <section id="menu">
+
+        <h2>Nuestros Platos</h2>
+
+        <div class="contenedor">
+
+            <div class="card">
+
+                <img src="https://tofuu.getjusto.com/orioneat-local/resized2/3FkrLBcr5Y6AYnyLN-1080-x.webp"
+                    alt="Pollo a la brasa">
+
+                <h3>1/4 Pollo a la Brasa</h3>
+
+                <p>
+                    Incluye papas fritas + ensalada + gaseosa Inca Kola 600ml.
+                </p>
+
+                <span>S/ 26.90</span>
+
+                <a href="https://wa.me/51987654321" class="btn">
+                    Pedir por Delivery
+                </a>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://tofuu.getjusto.com/orioneat-local/resized2/anQaPp9nyDFBguzta-1080-x.webp"
+                    alt="Pollo con papas">
+
+                <h3>1/2 Pollo con Papas</h3>
+
+                <p>
+                    Incluye papas fritas + ensaladas.
+                </p>
+
+                <span>S/ 19.99</span>
+
+                <a href="https://wa.me/51987654321" class="btn">
+                    Pedir por Delivery
+                </a>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://www.donbelisario.com.pe/media/catalog/product/m/o/mostrito_personal.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=700&width=700&canvas=700:700&format=jpeg"
+                    alt="Mostrito personal">
+
+                <h3>Mostrito Personal</h3>
+
+                <p>
+                    1/4 de Pollo + papas + arroz chaufa + cremas.
+                </p>
+
+                <span>S/ 32.90</span>
+
+                <a href="https://wa.me/51987654321" class="btn">
+                    Pedir por Delivery
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section id="bebidas">
+
+        <h2>Bebidas</h2>
+
+        <div class="contenedor">
+
+            <div class="card">
+
+                <img src="https://pasteleriasanantonio.com/recibir-hoy/wp-content/uploads/2022/12/chicha_morada_psa-1.png"
+                    alt="Chicha morada">
+
+                <h3>Chicha Morada</h3>
+
+                <p>
+                    Refrescante bebida tradicional peruana.
+                </p>
+
+                <span>S/ 8.00</span>
+
+                <a href="https://wa.me/51987654321" class="btn">
+                    Pedir por Delivery
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section id="promociones">
+
+        <h2>🔥 Promociones Especiales</h2>
+
+        <div class="contenedor">
+
+            <div class="card">
+
+                <img src="https://metroio.vtexassets.com/arquivos/ids/419880/546772-1.jpg?v=638279888326170000"
+                    alt="Combo familiar">
+
+                <h3>🍗 Combo Familiar</h3>
+
+                <p>
+                    1 pollo entero + papas fritas + ensalada + 1 litro de chicha morada.
+                </p>
+
+                <span>S/ 75.00</span>
+
+                <a href="https://wa.me/51987654321" class="btn">
+                    Pedir por Delivery
+                </a>
+
+            </div>
+            <div class="card">
+
+                <img src="https://tofuu.getjusto.com/orioneat-local/resized2/4jBEmvCebyshnD87E-300-x.webp"
+                    alt="Promo duo">
+
+                <h3>🔥 Promo Dúo</h3>
+
+                <p>
+                    1/2 pollo + papas grandes + 2 gaseosas de 600ml + ensalada.
+                </p>
+
+                <span>S/ 45.00</span>
+
+                <a href="https://wa.me/51987654321" class="btn">
+                    Pedir por Delivery
+                </a>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://metroio.vtexassets.com/arquivos/ids/419386/450914-1.jpg?v=638279872590370000"
+                    alt="Promo personal">
+
+                <h3>🍟 Promo Personal</h3>
+
+                <p>
+                    1/4 pollo + papas fritas + chicha morada personal.
+                </p>
+
+                <span>S/ 25.00</span>
+
+                <a href="https://wa.me/51987654321" class="btn">
+                    Pedir por Delivery
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+    <footer id="contacto">
+
+        <p>📍 San Juan de Lurigancho - Lima</p>
+
+        <p>📞 987 654 321</p>
+
+        <p>© 2026 Pollería El Sabor</p>
+
+    </footer>
+
+</body>
+
+</html>
