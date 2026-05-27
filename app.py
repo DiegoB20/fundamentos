@@ -254,5 +254,7 @@ html = """
 def inicio():
     return render_template_string(html)
 
+app = app
+
 if __name__ == "__main__":
     app.run(debug=True)
